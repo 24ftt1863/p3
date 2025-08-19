@@ -7,7 +7,7 @@ public class NumberOfDurians {
         Scanner input = new Scanner(System.in);
 
         System.out.print("Each durian cost $"+ DURIAN_PRICE +"\n");
-        System.out.print("How much money do you have? ");
+        System.out.print("How much money do you have? $");
         double money = input.nextDouble();
         int numberOfDurians = (int)(money / DURIAN_PRICE);
 
@@ -15,3 +15,4 @@ public class NumberOfDurians {
 
     }
 }
+
